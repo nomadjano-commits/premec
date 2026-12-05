@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tienda de repuestos para ascensores — Ascensores Premec</title>
+<link rel="icon" type="image/png" href="assets/premec/logo-limpio.png">
+<meta name="description" content="Repuestos para ascensores y montacargas. Armá tu pedido y envialo por WhatsApp: Ascensores Premec te confirma precio, stock y entrega.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&family=Doto:wght@900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/premec/premec.css">
+<script>document.documentElement.classList.add("is-loading")</script>
+</head>
+<body>
+<!-- Pantalla de carga -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="door l"></div><div class="door r"></div>
+  <div class="loader-box">
+    <img src="assets/premec/logo-limpio.png" alt="">
+    <div class="loader-led"><span class="arr">▲</span><span class="n" id="loaderNum">00</span><small>SUBIENDO<br>PISO</small></div>
+    <div class="loader-track"><i id="loaderBar"></i></div>
+  </div>
+</div>
+<script src="assets/premec/loader.js"></script>
+
+<!-- ================= NAV ================= -->
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="index.html" class="logo" aria-label="Ascensores Premec — inicio"><img src="assets/premec/logo-limpio.png" alt="Premec"></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html#empresa">Empresa</a>
+      <a href="index.html#servicios">Servicios</a>
+      <a href="index.html#tecnologia">Tecnología</a>
+      <a href="#catalogo" class="active">Tienda de repuestos</a>
+      <a href="index.html#contacto">Contacto</a>
+    </nav>
+    <button class="cart-btn" id="cartOpen" aria-label="Abrir pedido de repuestos">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+    <button class="burger" id="burger" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ================= CABECERA ================= -->
+<section class="shop-hero">
+  <div class="shop-hero-bg" id="heroBg"></div>
+  <div class="wrap">
+    <a href="index.html" class="back">← Volver a Ascensores Premec</a>
+    <div style="margin-top:26px"><span class="shop-flag"><i></i> Tienda online en preparación</span></div>
+    <h1>Repuestos para <em>ascensores</em>.</h1>
+    <p>Buscá el repuesto, armá tu pedido y envialo por WhatsApp. Te confirmamos precio, stock y entrega.</p>
+  </div>
+</section>
+
+<!-- ================= CATÁLOGO ================= -->
+<section class="sec shop" id="catalogo" style="padding-top:70px">
+  <div class="wrap">
+    <div class="steps">
+      <div class="step rv"><b>Buscá</b><small>Filtrá por categoría o escribí el repuesto.</small></div>
+      <div class="step rv"><b>Agregá</b><small>Sumá al pedido los repuestos y las cantidades.</small></div>
+      <div class="step rv"><b>Enviá</b><small>El pedido sale armado por WhatsApp.</small></div>
+      <div class="step rv"><b>Confirmamos</b><small>Te respondemos con precio, stock y entrega.</small></div>
+    </div>
+
+    <div class="shop-tools">
+      <label class="search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="q" placeholder="Buscar repuesto…" aria-label="Buscar repuesto">
+      </label>
+      <div class="cats" id="cats"></div>
+    </div>
+    <div class="products" id="products"></div>
+
+    <div class="shop-note">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--lime)" stroke-width="2" style="flex-shrink:0;margin-top:2px"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+      <span><b>¿No encontrás el repuesto?</b> Mandanos marca, modelo y una foto de la pieza por <a href="https://api.whatsapp.com/send?phone=5491124599574&text=Hola%2C%20busco%20un%20repuesto%3A" target="_blank" rel="noopener" style="color:var(--lime)">WhatsApp</a> y lo buscamos por vos.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div>
+        <img src="assets/premec/logo-limpio.png" alt="Premec" style="height:40px">
+        <p>Premec y Asociados — Servicio Integral de Consorcios. Fabricación, instalación y mantenimiento de ascensores y montacargas.</p>
+      </div>
+      <div class="ft-links">
+        <div><h5>Navegación</h5><a href="index.html">Inicio</a><a href="index.html#servicios">Servicios</a><a href="#catalogo">Tienda de repuestos</a><a href="index.html#contacto">Contacto</a></div>
+        <div><h5>Contacto</h5><a href="tel:+541142883699">11 4288-3699</a><a href="tel:+5491124599574">11 2459-9574</a><a href="tel:+5491156014435">11 5601-4435</a><a href="mailto:info@ascensorespremec.com.ar">info@ascensorespremec.com.ar</a></div>
+      </div>
+    </div>
+    <div class="copy"><span>© <span id="yr"></span> Ascensores Premec. Todos los derechos reservados.</span><span class="mono">Banfield · Buenos Aires</span></div>
+  </div>
+</footer>
+
+<a class="wa" href="https://api.whatsapp.com/send?phone=5491124599574&text=Hola%2C%20consulta%20desde%20la%20tienda%20web%3A" target="_blank" rel="noopener" aria-label="Hablá con nosotros por WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
+</a>
+
+<!-- Carrito / pedido -->
+<div class="drawer-bg" id="drawerBg"></div>
+<aside class="drawer" id="drawer" aria-label="Pedido de repuestos">
+  <div class="dr-head"><h3>Tu pedido</h3><button class="x" id="cartClose" aria-label="Cerrar">✕</button></div>
+  <div class="dr-list" id="drList"></div>
+  <div class="dr-foot">
+    <small>Los precios y el stock se confirman por WhatsApp antes de cerrar la compra.</small>
+    <button class="btn btn-lime" id="sendOrder" style="justify-content:center">Enviar pedido por WhatsApp</button>
+    <button class="btn btn-ghost" id="clearOrder" style="justify-content:center">Vaciar pedido</button>
+  </div>
+</aside>
+<div class="toast" id="toast">Agregado al pedido</div>
+
+<script>
+/* =========================================================
+   CATÁLOGO DE REPUESTOS
+   ---------------------------------------------------------
+   ⚠ CATÁLOGO DE EJEMPLO: reemplazá estos artículos por los
+   repuestos reales que vende Premec.
+   - precio: número en pesos (ej. 125000) o null → "Consultar precio"
+   - img: ruta a una foto (ej. "assets/repuestos/botonera.jpg") o "" → placeholder
+   ========================================================= */
+const WHATSAPP = "5491124599574";
+const CATALOGO = [
+  { id:"r1", cat:"Botoneras",            nombre:"Botonera de cabina",            desc:"[Marca / modelo / cantidad de paradas]", precio:null, img:"" },
+  { id:"r2", cat:"Botoneras",            nombre:"Botonera de palier",            desc:"[Marca / modelo]",                      precio:null, img:"" },
+  { id:"r3", cat:"Botoneras",            nombre:"Pulsador",                      desc:"[Tipo / diámetro / iluminación]",       precio:null, img:"" },
+  { id:"r4", cat:"Puertas y cerraduras", nombre:"Cerradura de puerta de palier", desc:"[Marca / modelo]",                      precio:null, img:"" },
+  { id:"r5", cat:"Puertas y cerraduras", nombre:"Operador de puertas",           desc:"[Marca / modelo]",                      precio:null, img:"" },
+  { id:"r6", cat:"Puertas y cerraduras", nombre:"Patín / guiador de puerta",     desc:"[Medida]",                              precio:null, img:"" },
+  { id:"r7", cat:"Maniobra y control",   nombre:"Variador de frecuencia VVVF",   desc:"[Potencia / marca]",                    precio:null, img:"" },
+  { id:"r8", cat:"Maniobra y control",   nombre:"Contactor",                     desc:"[Tensión / amperaje]",                  precio:null, img:"" },
+  { id:"r9", cat:"Maniobra y control",   nombre:"Indicador de posición",         desc:"[Tipo de display]",                     precio:null, img:"" },
+  { id:"r10",cat:"Tracción",             nombre:"Cable de acero para ascensor",  desc:"[Diámetro / metros]",                   precio:null, img:"" },
+  { id:"r11",cat:"Tracción",             nombre:"Polea",                         desc:"[Diámetro / canales]",                  precio:null, img:"" },
+  { id:"r12",cat:"Seguridad",            nombre:"Sensor de carga",               desc:"[Modelo]",                              precio:null, img:"" },
+];
+
+const ICONOS = {
+  "Botoneras":'<svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="6" y="2" width="12" height="20" rx="2"/><circle cx="12" cy="8" r="2"/><circle cx="12" cy="15" r="2"/></svg>',
+  "Puertas y cerraduras":'<svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M12 3v18"/><circle cx="15" cy="12" r="1"/></svg>',
+  "Maniobra y control":'<svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9zM9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>',
+  "Tracción":'<svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="8" r="5"/><circle cx="12" cy="8" r="1.5"/><path d="M7 8v14M17 8v14"/></svg>',
+  "Seguridad":'<svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>'
+};
+
+/* ---------- Tienda ---------- */
+(() => {
+  const $ = s => document.querySelector(s);
+  const fmt = n => n == null ? null : "$ " + n.toLocaleString("es-AR");
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const cats = ["Todos", ...new Set(CATALOGO.map(p => p.cat))];
+  // categoría inicial desde el enlace (ej. tienda.html#Botoneras)
+  let cat = "Todos", q = "";
+  try { const h = decodeURIComponent(location.hash.slice(1)); if (cats.includes(h)) cat = h; } catch(e) {}
+  let cart = {};
+  try { cart = JSON.parse(localStorage.getItem("premec_pedido") || "{}"); } catch(e) {}
+
+  $("#cats").innerHTML = cats.map(c => `<button class="cat${c===cat?" on":""}" data-c="${esc(c)}">${esc(c)}</button>`).join("");
+  $("#cats").addEventListener("click", e => {
+    const b = e.target.closest(".cat"); if (!b) return;
+    cat = b.dataset.c;
+    document.querySelectorAll(".cat").forEach(x => x.classList.toggle("on", x === b));
+    history.replaceState(null, "", cat === "Todos" ? location.pathname : "#" + encodeURIComponent(cat));
+    render();
+  });
+  $("#q").addEventListener("input", e => { q = e.target.value.trim().toLowerCase(); render(); });
+
+  function render() {
+    const list = CATALOGO.filter(p => (cat === "Todos" || p.cat === cat) &&
+      (!q || (p.nombre + " " + p.desc + " " + p.cat).toLowerCase().includes(q)));
+    $("#products").innerHTML = list.length ? list.map((p, i) => `
+      <article class="prod" style="animation-delay:${i*45}ms">
+        <div class="prod-img">${p.img ? `<img src="${esc(p.img)}" alt="${esc(p.nombre)}" style="width:100%;height:100%;object-fit:cover">` : (ICONOS[p.cat]||"") + '<span class="ph mono">FOTO DEL REPUESTO</span>'}<span class="tag">${esc(p.cat)}</span></div>
+        <div class="prod-body">
+          <h4>${esc(p.nombre)}</h4><p>${esc(p.desc)}</p>
+          <div class="prod-foot">
+            ${p.precio != null ? `<span class="price">${fmt(p.precio)}</span>` : `<span class="price ask">Consultar precio</span>`}
+            <button class="add${cart[p.id]?" done":""}" data-id="${p.id}" aria-label="Agregar ${esc(p.nombre)} al pedido">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg></button>
+          </div>
+        </div>
+      </article>`).join("") : `<div class="empty">No encontramos repuestos con ese criterio. Escribinos por WhatsApp y lo buscamos.</div>`;
+  }
+  $("#products").addEventListener("click", e => {
+    const b = e.target.closest(".add"); if (!b) return;
+    cart[b.dataset.id] = (cart[b.dataset.id] || 0) + 1;
+    b.classList.add("done"); save(); toast("Agregado al pedido");
+  });
+
+  function save() { localStorage.setItem("premec_pedido", JSON.stringify(cart)); drawCart(); }
+  function drawCart() {
+    const ids = Object.keys(cart).filter(id => cart[id] > 0 && CATALOGO.find(p => p.id === id));
+    const total = ids.reduce((a, id) => a + cart[id], 0);
+    $("#cartCount").textContent = total;
+    $("#cartCount").classList.toggle("on", total > 0);
+    $("#drList").innerHTML = ids.length ? ids.map(id => {
+      const p = CATALOGO.find(x => x.id === id);
+      return `<div class="dr-item"><div class="t">${esc(p.nombre)}<small>${p.precio!=null?fmt(p.precio):"Precio a confirmar"}</small></div>
+        <div class="qty"><button data-d="-1" data-id="${id}" aria-label="Quitar uno">−</button><span>${cart[id]}</span><button data-d="1" data-id="${id}" aria-label="Agregar uno">+</button></div></div>`;
+    }).join("") : `<div class="dr-empty">Todavía no agregaste repuestos.</div>`;
+  }
+  $("#drList").addEventListener("click", e => {
+    const b = e.target.closest("button[data-d]"); if (!b) return;
+    const id = b.dataset.id; cart[id] = (cart[id] || 0) + Number(b.dataset.d);
+    if (cart[id] <= 0) delete cart[id];
+    save(); render();
+  });
+  const open = v => { $("#drawer").classList.toggle("open", v); $("#drawerBg").classList.toggle("open", v); };
+  $("#cartOpen").onclick = () => open(true);
+  $("#cartClose").onclick = $("#drawerBg").onclick = () => open(false);
+  $("#clearOrder").onclick = () => { cart = {}; save(); render(); };
+  $("#sendOrder").onclick = () => {
+    const ids = Object.keys(cart).filter(id => cart[id] > 0 && CATALOGO.find(p => p.id === id));
+    if (!ids.length) { toast("El pedido está vacío"); return; }
+    const lines = ids.map(id => { const p = CATALOGO.find(x => x.id === id); return `• ${cart[id]} x ${p.nombre} (${p.desc})`; });
+    const msg = "Hola, quiero consultar por estos repuestos desde la tienda web:\n\n" + lines.join("\n") + "\n\n¿Me confirman precio y disponibilidad?";
+    window.open(`https://api.whatsapp.com/send?phone=${WHATSAPP}&text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+  };
+  let tt; function toast(t) { const el = $("#toast"); el.textContent = t; el.classList.add("show"); clearTimeout(tt); tt = setTimeout(() => el.classList.remove("show"), 1800); }
+  render(); drawCart();
+})();
+
+/* ---------- Nav, reveal, parallax ---------- */
+(() => {
+  const nav = document.getElementById("nav");
+  const links = document.getElementById("navLinks");
+  document.getElementById("burger").onclick = () => links.classList.toggle("open");
+  links.addEventListener("click", e => { if (e.target.tagName === "A") links.classList.remove("open"); });
+  document.getElementById("yr").textContent = new Date().getFullYear();
+
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.querySelectorAll(".steps").forEach(g => [...g.children].forEach((c, i) => c.style.transitionDelay = (i * 90) + "ms"));
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+  }), { threshold: .15 });
+  document.querySelectorAll(".rv,.step").forEach(el => io.observe(el));
+
+  const heroBg = document.getElementById("heroBg");
+  let ticking = false;
+  function onScroll() {
+    nav.classList.toggle("scrolled", scrollY > 40);
+    if (!reduce && scrollY < innerHeight) heroBg.style.transform = `translate3d(0,${scrollY * .3}px,0)`;
+    ticking = false;
+  }
+  addEventListener("scroll", () => { if (!ticking) { requestAnimationFrame(onScroll); ticking = true; } }, { passive: true });
+  onScroll();
+})();
+</script>
+</body>
+</html>

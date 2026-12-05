@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ascensores Premec — Fabricación, instalación y mantenimiento de ascensores</title>
+<link rel="icon" type="image/png" href="assets/premec/logo-limpio.png">
+<meta name="description" content="Premec y Asociados: más de 40 años en la fabricación integral de ascensores y montacargas, instalación, mantenimiento y guardia técnica. Tienda de repuestos para ascensores. Banfield, Buenos Aires.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&family=Doto:wght@900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/premec/premec.css">
+<script>document.documentElement.classList.add("is-loading")</script>
+</head>
+<body>
+<!-- Pantalla de carga -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="door l"></div><div class="door r"></div>
+  <div class="loader-box">
+    <img src="assets/premec/logo-limpio.png" alt="">
+    <div class="loader-led"><span class="arr">▲</span><span class="n" id="loaderNum">00</span><small>SUBIENDO<br>PISO</small></div>
+    <div class="loader-track"><i id="loaderBar"></i></div>
+  </div>
+</div>
+<script src="assets/premec/loader.js"></script>
+
+<!-- ================= NAV ================= -->
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#inicio" class="logo" aria-label="Ascensores Premec — inicio"><img src="assets/premec/logo-limpio.png" alt="Premec"></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#empresa">Empresa</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#tecnologia">Tecnología</a>
+      <a href="tienda.html" target="_blank" rel="noopener">Tienda de repuestos ↗</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <div class="floor mono" title="Piso actual" aria-hidden="true"><span class="arrow" id="floorArrow">▲</span><span>PISO</span><span class="num" id="floorNum">PB</span></div>
+    <a href="#contacto" class="btn btn-lime">Solicitar cotización</a>
+    <button class="burger" id="burger" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="inicio" data-floor="PB">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="wrap">
+    <span class="eyebrow">Premec y Asociados · Servicio Integral de Consorcios</span>
+    <h1>
+      <span class="line"><span>Ascensores</span></span>
+      <span class="line"><span>que <em>elevan</em></span></span>
+      <span class="line"><span>tu edificio.</span></span>
+    </h1>
+    <p class="lead">Más de 40 años dedicados a la fabricación integral de ascensores y montacargas, su instalación y su mantenimiento completo.</p>
+    <div class="hero-ctas">
+      <a href="#contacto" class="btn btn-lime">Solicitar cotización
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+      <a href="tienda.html" target="_blank" rel="noopener" class="btn btn-ghost">Tienda de repuestos ↗</a>
+    </div>
+  <div class="hero-panel">
+    <div class="hp-item"><div class="hp-dot"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div><b>Conservador habilitado</b><small>Municipalidad de la Ciudad de Buenos Aires</small></div></div>
+    <div class="hp-item"><div class="hp-dot"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><b>Guardia técnica 24 hs</b><small>Servicio técnico y emergencias</small></div></div>
+  </div>
+  </div>
+  <div class="scroll-cue mono">BAJAR<i></i></div>
+</section>
+
+<!-- ================= FRANJA ================= -->
+<div class="led" aria-label="Servicios: Fabricación, Instalación, Mantenimiento, Guardia técnica 24 hs, Tecnología VVVF, Planta propia, +40 años">
+  <div class="led-cap"><i></i>EN SERVICIO</div>
+  <div class="led-screen" aria-hidden="true"><div class="led-track" id="ledTrack">
+    <span>Fabricación <b>▲</b> Instalación <b>▲</b> Mantenimiento <b>▲</b> Guardia técnica 24 hs <b>▲</b> Tecnología VVVF <b>▲</b> Planta propia <b>▲</b> +40 años <b>▲</b></span>
+    <span>Fabricación <b>▲</b> Instalación <b>▲</b> Mantenimiento <b>▲</b> Guardia técnica 24 hs <b>▲</b> Tecnología VVVF <b>▲</b> Planta propia <b>▲</b> +40 años <b>▲</b></span>
+  </div></div>
+  <div class="led-cap r">▲ PREMEC</div>
+</div>
+
+<!-- ================= EMPRESA ================= -->
+<section class="sec" id="empresa" data-floor="01">
+  <div class="wrap about-grid">
+    <div class="about-img rv-mask">
+      <img src="assets/premec/instalacion.jpg" alt="Botonera de ascensor iluminada" data-parallax="0.07">
+    </div>
+    <div class="about-text">
+      <span class="floor-tag mono rv">PISO <b>01</b> — EMPRESA</span>
+      <h2 class="rv">Fabricamos, instalamos y mantenemos. Todo en casa.</h2>
+      <p class="rv">Premec cuenta con más de 40 años de trayectoria en el rubro, dedicada a la fabricación integral de ascensores y montacargas y a su mantenimiento completo.</p>
+      <p class="rv">Somos conservadores habilitados por la Municipalidad de la Ciudad de Buenos Aires, cumplimos con todos los requisitos legales y contamos con talleres y planta propios. Una amplia trayectoria aportando innovación al mercado de elevadores.</p>
+      <div class="stats rv">
+        <div class="stat"><div class="n"><span data-count="40">0</span>+</div><div class="l">años en el rubro</div></div>
+        <div class="stat"><div class="n"><span data-count="24">0</span> hs</div><div class="l">guardia técnica</div></div>
+        <div class="stat"><div class="n">100%</div><div class="l">planta y talleres propios</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICIOS ================= -->
+<section class="sec services" id="servicios" data-floor="02">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="floor-tag mono rv">PISO <b>02</b> — SERVICIOS</span>
+        <h2 class="rv">Servicio integral para tu consorcio.</h2>
+      </div>
+      <p class="rv">Desde la fabricación hasta la guardia de emergencias: un solo responsable para todo el ciclo de vida de tus ascensores.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc rv"><span class="idx mono">/01</span>
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="2" width="16" height="20" rx="1"/><path d="M12 2v20M9 9l-2 2 2 2M15 9l2 2-2 2"/></svg></div>
+        <h3>Fabricación integral</h3><p>Fabricamos ascensores y montacargas en nuestra planta propia.</p></article>
+      <article class="svc rv"><span class="idx mono">/02</span>
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div>
+        <h3>Instalación</h3><p>Hacemos la instalación completa de tus equipos en el edificio.</p></article>
+      <article class="svc rv"><span class="idx mono">/03</span>
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.7 1.7 0 0 0 3 15H3a2 2 0 1 1 0-4h.1A1.7 1.7 0 0 0 4.6 9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.7 1.7 0 0 0 9 4.6V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0 1.2 2.9H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></div>
+        <h3>Mantenimiento</h3><p>Nos ocupamos del mantenimiento integral de ascensores y montacargas.</p></article>
+      <article class="svc rv"><span class="idx mono">/04</span>
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></div>
+        <h3>Guardia técnica</h3><p>Servicio técnico y de emergencias las 24 hs.</p></article>
+      <article class="svc rv"><span class="idx mono">/05</span>
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3>Conservador habilitado</h3><p>Habilitados por la Municipalidad de la Ciudad de Buenos Aires, con todos los requisitos legales.</p></article>
+      <article class="svc rv"><span class="idx mono">/06</span>
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 20h20M4 20V9l5 3V9l5 3V9l5 3v8"/><path d="M18 4v5"/></svg></div>
+        <h3>Planta y talleres propios</h3><p>Control total sobre la calidad: fabricamos y reparamos en nuestras propias instalaciones.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TECNOLOGÍA ================= -->
+<section class="sec" id="tecnologia" data-floor="03">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="floor-tag mono rv">PISO <b>03</b> — TECNOLOGÍA</span>
+        <h2 class="rv">Confort, ahorro y seguridad en cada viaje.</h2>
+      </div>
+    </div>
+    <div class="tech-row">
+      <div class="tech-img rv-mask"><img src="assets/premec/slide1.jpg" alt="Hall con puertas de ascensor de acero inoxidable" data-parallax="0.07"></div>
+      <div class="tech-txt">
+        <span class="k mono rv">Confort y ahorro</span>
+        <h3 class="rv">Variación de frecuencia VVVF</h3>
+        <p class="rv">Última tecnología en variación de frecuencia para arranques y frenadas suaves y un consumo eléctrico más eficiente.</p>
+        <span class="chip mono rv">VVVF · Variable Voltage Variable Frequency</span>
+      </div>
+    </div>
+    <div class="tech-row flip">
+      <div class="tech-img rv-mask"><img src="assets/premec/slide2.jpg" alt="Hueco de ascensor visto desde arriba" data-parallax="0.07"></div>
+      <div class="tech-txt">
+        <span class="k mono rv">Óptima seguridad</span>
+        <h3 class="rv">Control de carga con detección de dos señales</h3>
+        <p class="rv">Doble detección para controlar la carga de la cabina y viajar siempre dentro de los márgenes seguros.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TIENDA (teaser → tienda.html) ================= -->
+<section class="sec" id="tienda" data-floor="04" style="padding-bottom:20px">
+  <div class="wrap">
+    <div class="teaser rv scale">
+      <div style="position:relative">
+        <span class="floor-tag mono">PISO <b>04</b> — TIENDA</span>
+        <h2>Repuestos para ascensores, en nuestra tienda online.</h2>
+        <p>Buscá el repuesto, armá tu pedido y envialo por WhatsApp. Te confirmamos precio, stock y entrega.</p>
+        <a href="tienda.html" target="_blank" rel="noopener" class="btn btn-lime">Entrar a la tienda
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
+      <div class="t-cats">
+        <a class="t-cat" href="tienda.html#Botoneras" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="2" width="12" height="20" rx="2"/><circle cx="12" cy="8" r="2"/><circle cx="12" cy="15" r="2"/></svg>Botoneras</a>
+        <a class="t-cat" href="tienda.html#Puertas y cerraduras" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M12 3v18"/><circle cx="15" cy="12" r="1"/></svg>Puertas y cerraduras</a>
+        <a class="t-cat" href="tienda.html#Maniobra y control" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9zM9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>Maniobra y control</a>
+        <a class="t-cat" href="tienda.html#Tracción" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="5"/><circle cx="12" cy="8" r="1.5"/><path d="M7 8v14M17 8v14"/></svg>Tracción</a>
+        <a class="t-cat all" href="tienda.html" target="_blank" rel="noopener">Ver todo el catálogo <span>↗</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="band">
+  <div class="wrap">
+    <div class="band-inner rv scale">
+      <div class="band-bg" id="bandBg"></div>
+      <span class="eyebrow">Asesoramiento</span>
+      <h2 style="margin-top:16px">¿Necesitás asesoramiento para tu edificio?</h2>
+      <p>Hacemos consultas telefónicas de lunes a viernes de 8 a 17 hs al 11 2459-9574.</p>
+      <div style="display:flex;gap:14px;flex-wrap:wrap">
+        <a href="tel:+5491124599574" class="btn btn-lime">Llamar ahora</a>
+        <a href="#contacto" class="btn btn-ghost">Solicitar cotización</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACTO ================= -->
+<section class="sec" id="contacto" data-floor="05" style="padding-top:60px">
+  <div class="wrap contact-grid">
+    <div>
+      <span class="floor-tag mono rv">PISO <b>05</b> — CONTACTO</span>
+      <h2 class="rv" style="font-size:clamp(34px,4.4vw,56px);line-height:1;font-weight:800;letter-spacing:-.03em;margin-top:16px">Hablemos de tu edificio.</h2>
+      <div class="c-list">
+        <a class="c-item rv" href="https://api.whatsapp.com/send?phone=5491124599574&text=Hola%2C%20consulta%20desde%20el%20sitio%20web%3A" target="_blank" rel="noopener"><div class="hp-dot"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></div><div><small>WhatsApp</small><b>11 2459-9574</b></div></a>
+        <a class="c-item rv" href="tel:+541142883699"><div class="hp-dot"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></div><div><small>Teléfonos</small><b>11 4288-3699 · 11 5601-4435</b></div></a>
+        <a class="c-item rv" href="mailto:info@ascensorespremec.com.ar"><div class="hp-dot"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></div><div><small>Email</small><b>info@ascensorespremec.com.ar</b></div></a>
+        <div class="c-item rv"><div class="hp-dot"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><small>Ubicación</small><b>Banfield, Buenos Aires</b></div></div>
+        <div class="c-item rv"><div class="hp-dot"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><small>Oficina</small><b>Lunes a viernes de 8 a 17 hs</b></div></div>
+      </div>
+    </div>
+    <form class="card rv" id="contactForm">
+      <div class="f"><label for="fn">Nombre</label><input id="fn" required autocomplete="name"></div>
+      <div class="f"><label for="ft">Teléfono</label><input id="ft" type="tel" autocomplete="tel"></div>
+      <div class="f full"><label for="fe">Email</label><input id="fe" type="email" autocomplete="email"></div>
+      <div class="f full"><label for="fs">Consulta sobre</label>
+        <select id="fs">
+          <option>Cotización de mantenimiento</option>
+          <option>Ascensor o montacargas nuevo</option>
+          <option>Repuestos</option>
+          <option>Otra consulta</option>
+        </select></div>
+      <div class="f full"><label for="fm">Mensaje</label><textarea id="fm" placeholder="Contanos sobre tu edificio: dirección, cantidad de ascensores, qué necesitás…" required></textarea></div>
+      <button class="btn btn-lime full" style="grid-column:1/-1" type="submit">Enviar consulta por WhatsApp</button>
+      <small class="hint">Al enviar se abre WhatsApp con tu mensaje listo. También podés escribirnos a info@ascensorespremec.com.ar</small>
+    </form>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div>
+        <img src="assets/premec/logo-limpio.png" alt="Premec" style="height:40px">
+        <p>Premec y Asociados — Servicio Integral de Consorcios. Fabricación, instalación y mantenimiento de ascensores y montacargas.</p>
+      </div>
+      <div class="ft-links">
+        <div><h5>Navegación</h5><a href="#empresa">Empresa</a><a href="#servicios">Servicios</a><a href="#tecnologia">Tecnología</a><a href="tienda.html" target="_blank" rel="noopener">Tienda de repuestos ↗</a></div>
+        <div><h5>Contacto</h5><a href="tel:+541142883699">11 4288-3699</a><a href="tel:+5491124599574">11 2459-9574</a><a href="tel:+5491156014435">11 5601-4435</a><a href="mailto:info@ascensorespremec.com.ar">info@ascensorespremec.com.ar</a></div>
+      </div>
+    </div>
+    <div class="copy"><span>© <span id="yr"></span> Ascensores Premec. Todos los derechos reservados.</span><span class="mono">Banfield · Buenos Aires</span></div>
+  </div>
+</footer>
+
+<!-- WhatsApp flotante -->
+<a class="wa" href="https://api.whatsapp.com/send?phone=5491124599574&text=Hola%2C%20consulta%20desde%20el%20sitio%20web%3A" target="_blank" rel="noopener" aria-label="Hablá con nosotros por WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
+</a>
+
+
+<script>
+const WHATSAPP = "5491124599574";
+
+/* ---------- Formulario → WhatsApp ---------- */
+document.getElementById("contactForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const v = id => document.getElementById(id).value.trim();
+  const msg = `Hola, consulta desde el sitio web:\n\nNombre: ${v("fn")}\nTeléfono: ${v("ft")}\nEmail: ${v("fe")}\nConsulta sobre: ${v("fs")}\n\n${v("fm")}`;
+  window.open(`https://api.whatsapp.com/send?phone=${WHATSAPP}&text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+});
+
+/* ---------- Nav, menú, piso ---------- */
+(() => {
+  const nav = document.getElementById("nav");
+  const links = document.getElementById("navLinks");
+  document.getElementById("burger").onclick = () => links.classList.toggle("open");
+  links.addEventListener("click", e => { if (e.target.tagName === "A") links.classList.remove("open"); });
+  document.getElementById("yr").textContent = new Date().getFullYear();
+
+  const secs = [...document.querySelectorAll("[data-floor]")];
+  const num = document.getElementById("floorNum"), arrow = document.getElementById("floorArrow");
+  let current = "PB", lastY = scrollY;
+  function onScroll() {
+    nav.classList.toggle("scrolled", scrollY > 40);
+    const mid = innerHeight * .4;
+    let f = secs[0];
+    for (const s of secs) if (s.getBoundingClientRect().top <= mid) f = s;
+    const fl = f.dataset.floor;
+    if (fl !== current) {
+      current = fl; num.textContent = fl;
+      document.querySelectorAll(".nav-links a").forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + f.id));
+    }
+    arrow.style.transform = scrollY < lastY ? "rotate(180deg)" : "none";
+    lastY = scrollY;
+  }
+  addEventListener("scroll", onScroll, { passive: true }); onScroll();
+})();
+
+/* ---------- Reveal + stagger + counters ---------- */
+(() => {
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // stagger: hermanos con .rv dentro del mismo padre
+  document.querySelectorAll(".svc-grid,.steps,.c-list,.stats").forEach(g =>
+    [...g.children].forEach((c, i) => c.style.transitionDelay = (i * 90) + "ms"));
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add("in");
+    e.target.querySelectorAll("[data-count]").forEach(count);
+    io.unobserve(e.target);
+  }), { threshold: .06, rootMargin: "0px 0px 40px 0px" });
+  document.querySelectorAll(".rv,.rv-mask,.step").forEach(el => io.observe(el));
+
+  function count(el) {
+    const to = +el.dataset.count;
+    if (reduce) { el.textContent = to; return; }
+    const t0 = performance.now(), dur = 1600;
+    (function tick(t) {
+      const p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(to * e);
+      if (p < 1) requestAnimationFrame(tick);
+    })(t0);
+  }
+
+  // glow que sigue al mouse en las tarjetas de servicio
+  document.querySelectorAll(".svc").forEach(c => c.addEventListener("pointermove", e => {
+    const r = c.getBoundingClientRect();
+    c.style.setProperty("--mx", (e.clientX - r.left) + "px");
+    c.style.setProperty("--my", (e.clientY - r.top) + "px");
+  }));
+
+  /* ---------- Parallax ---------- */
+  if (reduce) return;
+  const heroBg = document.getElementById("heroBg"), bandBg = document.getElementById("bandBg");
+  const imgs = [...document.querySelectorAll("[data-parallax]")];
+  let ticking = false;
+  function para() {
+    const y = scrollY;
+    if (y < innerHeight * 1.2) heroBg.style.transform = `translate3d(0,${y * .35}px,0) scale(1.1)`;
+    const rb = bandBg.parentElement.getBoundingClientRect();
+    bandBg.style.transform = `translate3d(0,${Math.max(-80, Math.min(80, (rb.top + rb.height / 2 - innerHeight / 2) * -.12))}px,0)`;
+    imgs.forEach(img => {
+      const r = img.parentElement.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > innerHeight) return;
+      img.style.transform = `translate3d(0,${(r.top + r.height / 2 - innerHeight / 2) * -img.dataset.parallax}px,0)`;
+    });
+    ticking = false;
+  }
+  addEventListener("scroll", () => { if (!ticking) { requestAnimationFrame(para); ticking = true; } }, { passive: true });
+  para();
+})();
+/* ---------- Visor LED: avance continuo que acelera con el scroll ---------- */
+(() => {
+  const tr = document.getElementById("ledTrack"); if (!tr) return;
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  let x = 0, boost = 0, lastY = scrollY, visible = true;
+  new IntersectionObserver(([e]) => visible = e.isIntersecting).observe(tr);
+  (function loop() {
+    const dy = Math.abs(scrollY - lastY); lastY = scrollY;
+    boost += (Math.min(dy, 120) * .35 - boost) * .08;
+    if (visible) {
+      x -= .55 + boost;
+      const half = tr.scrollWidth / 2;
+      if (-x >= half) x += half;
+      tr.style.transform = `translate3d(${x}px,0,0)`;
+    }
+    requestAnimationFrame(loop);
+  })();
+})();
+</script>
+</body>
+</html>
